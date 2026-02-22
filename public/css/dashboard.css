@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff3e8;
+}
+
+.topbar {
+    background: #8b9a6c;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-weight: bold;
+    color: #fff;
+}
+
+.topbar input {
+    flex: 1;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+.icons a {
+    margin-left: 10px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.banner {
+    background: #9cab7b;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
+
+.content {
+    padding: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card button {
+    background: #8b9a6c;
+    border: none;
+    color: #fff;
+    padding: 6px 12px;
+    margin-top: 5px;
+}
